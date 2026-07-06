@@ -4,6 +4,7 @@ NexaBot AI is an AI-powered chatbot built with Streamlit, Gemini API, ChromaDB, 
 
 The chatbot allows users to upload multiple PDF or TXT files, process them into searchable chunks, and ask questions based on the uploaded documents.
 
+Live Demo: https://nexabot-ai-e2j3gaycppyo5wewceiugx.streamlit.app/
 ## Features
 
 - Conversational AI chatbot
